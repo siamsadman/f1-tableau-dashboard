@@ -79,9 +79,9 @@ flowchart LR
 
 The safety car band needs a lap to match a *range* of laps. Tableau relationships only match on equality, so the safety car tables are joined physically inside the logical table, with a join calculation on each side. The tyre stints only need equality, so they stay a relationship and don't multiply the lap rows.
 
-### Why every LOD includes year
+### Why every LOD is keyed on year or race id
 
-The dashboard started as 2025 only. Every FIXED expression was written with `[year]` in it from the start (`{FIXED [year], [driverId] : ...}`), so going from one season to three meant widening the year filter and adding a Year parameter. No calculation had to be rewritten.
+The dashboard started as 2025 only. Each FIXED expression was written so it can never mix seasons: 17 of the 20 include `[year]` (for example `{FIXED [year], [driverId] : ...}`), and the other 3 (`Race Laps`, `Winner Team`, `Winner Code`) are keyed on `[raceId]`, which is unique across seasons. Going from one season to three meant widening the year filter and adding a Year parameter. No calculation had to be rewritten.
 
 ---
 
