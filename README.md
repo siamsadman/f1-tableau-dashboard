@@ -8,7 +8,7 @@ A 2-page Tableau Public dashboard covering three Formula 1 seasons (2023–2025,
 
 > **About this project:** I'm a BI Developer and Reporting Analyst who works mainly in Power BI and SQL Server. This is a Tableau project I built to learn Tableau's own way of doing things, especially LOD expressions, table calculations and dashboard actions, on a dataset I hadn't used before. I'd describe my Tableau level as working knowledge, not expert. Design, layout and the build in Tableau are mine; I used Claude (an AI assistant) for data preparation, calculation ideas and review.
 >
-> Microsoft certified: DP-600 (Fabric Analytics Engineer Associate), PL-300 (Power BI Data Analyst Associate).
+> Microsoft certified: DP-700 (Fabric Data Engineer Associate), DP-600 (Fabric Analytics Engineer Associate), PL-300 (Power BI Data Analyst Associate).
 >
 > [Connect on LinkedIn](https://www.linkedin.com/in/siam-sadman)
 
